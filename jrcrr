@@ -1,6 +1,4 @@
-#PLAYLISTV: pltv-logo="https://fliperamaxxi.com/img/cms/one.png" pltv-name="Exclusivo Clientes" pltv-description="Filmes e Séries" pltv-cover="https://http2.mlstatic.com/lista-iptv-filmes-series-e-animes-13000-conteudos-lanca-D_NQ_NP_703799-MLB26626833973_012018-F.jpg" pltv-author="João Victor" pltv-site="xxxx" pltv-email="xxxx" pltv-phone="xxxx"
-
-***FILMES***
+#EXTM3U pltv-logo="https://fliperamaxxi.com/img/cms/one.png" pltv-name="Exclusivo Clientes" pltv-description="Filmes e Séries" pltv-cover="https://http2.mlstatic.com/lista-iptv-filmes-series-e-animes-13000-conteudos-lanca-D_NQ_NP_703799-MLB26626833973_012018-F.jpg" pltv-author="João Victor" pltv-site="xxxx" pltv-email="xxxx" pltv-phone="xxxx"
 
 #EXTINF:-1 tvg-logo="https://cdn.ome.lt/extras/capas/ligaPosterNacional.jpg" group-title="Filmes Lançamentos", Liga da Justiça
 http://cdn1.ntcdn.us/content/httpdelivery/filmes2018/JUSTICALIGA2017DUB-BAIXO.mp4
@@ -31,10 +29,6 @@ http://cdn1.ntcdn.us/content/httpdelivery/filmes2017/PIRATAS5DUB-BAIXO.mp4
 
 #EXTINF:-1 tvg-logo="https://img.fstatic.com/AurtQDCApMuSXpRxiCuTrfRatXA=/fit-in/290x478/smart/https://cdn.fstatic.com/media/movies/covers/2017/12/1200x630bb_bxAtMQU.jpg" group-title="Filmes Lançamentos", Paralisia
 http://cdnv18.ec.cx/RedeCanais/RedeCanais/RCFServer4/ondemand/PARLSIA.mp4
-
-***SERIES***
-
-****Lucifer****
 
 #EXTINF:-1 tvg-logo="http://cdnstk.ntcdn.us/wp-content/uploads/2017/07/content_pic.jpg" group-title="Lucifer Temporada 1", Episodio 1
 https://r1---sn-gpv7enek.googlevideo.com/videoplayback?requiressl=yes&id=132f5037132a31ff&itag=18&source=blogger&app=blogger&ip=0.0.0.0&ipbits=0&expire=1521221120&sparams=expire,id,ip,ipbits,itag,mip,mm,mn,ms,mv,pl,requiressl,sc,source&signature=7AD87DA4ECCAE9C4729D582C9045EA047BF2E875.69809CB3EDF4FC1A66754479A03F743030667C60&key=cms1&cms_redirect=yes&mip=192.141.72.0&mm=30&mn=sn-gpv7enek&ms=nxu&mt=1519073540&mv=m&pl=24&sc=yes
@@ -171,9 +165,6 @@ https://r5---sn-gpv7ener.googlevideo.com/videoplayback?requiressl=yes&id=ff6356d
 #EXTINF:-1 tvg-logo="http://g1filmesonline.info/wp-content/uploads/2017/11/4tfVjOc5mD0dnakllL8nxyooxmO-min.jpg" group-title="Lucifer Temporada 3", Episodio 14 LEG
 https://r3---sn-gpv7enek.googlevideo.com/videoplayback?requiressl=yes&id=ce291b7a5ea64baf&itag=18&source=blogger&app=blogger&ip=0.0.0.0&ipbits=0&expire=1521223180&sparams=expire,id,ip,ipbits,itag,mip,mm,mn,ms,mv,pl,requiressl,sc,source&signature=52B153BE351346665E3C7E17FDB65B5B79EAAA78.1210ECF87B37A1055633EC11CAB788C485D6B963&key=cms1&cms_redirect=yes&mip=192.141.72.0&mm=30&mn=sn-gpv7enek&ms=nxu&mt=1519075581&mv=m&pl=24&sc=yes
 
-
-******Vikings******
-
 #EXTINF:-1 tvg-logo="http://www.megafilmeshd21.org/wp-content/uploads/2016/09/1-26.jpg" group-title="Vikings Temporada 1", Episodio 1
 https://r5---sn-gpv7eney.googlevideo.com/videoplayback?requiressl=yes&id=b2db5d25e72f2a10&itag=18&source=blogger&app=blogger&ip=0.0.0.0&ipbits=0&expire=1521224684&sparams=expire,id,ip,ipbits,itag,mip,mm,mn,ms,mv,pl,requiressl,sc,source&signature=36AC337032D64D4B8CFC282D001FCB10E4CF7407.478C70ED6068B535ADFFFFFFD7EA2D4FC8D5B623&key=cms1&cms_redirect=yes&mip=192.141.72.0&mm=30&mn=sn-gpv7eney&ms=nxu&mt=1519077139&mv=m&pl=24&sc=yes
 
@@ -260,4 +251,3 @@ https://r2---sn-gpv7dn7l.googlevideo.com/videoplayback?requiressl=yes&id=ee320d5
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/6/61/Vikings_Temporada_3_Poster.jpg/240px-Vikings_Temporada_3_Poster.jpg" group-title="Vikings Temporada 3", Episodio 10
 https://r3---sn-gpv7enek.googlevideo.com/videoplayback?requiressl=yes&id=614a6d42ff0e68d1&itag=18&source=blogger&app=blogger&ip=0.0.0.0&ipbits=0&expire=1521310562&sparams=expire,id,ip,ipbits,itag,mip,mm,mn,ms,mv,pl,requiressl,sc,source&signature=2411E4FAFD530D49BC8FA9B3CA0E35B9BF27BEF4.5DCE5192628CC6E4476A09D24292B8B666649801&key=cms1&cms_redirect=yes&mip=192.141.72.93&mm=30&mn=sn-gpv7enek&ms=nxu&mt=1519163001&mv=m&pl=24&sc=yes
-
